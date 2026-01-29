@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.right{
+    margin-top: 50px;
+}
+.right span {
+  font-family: "Dancing Script", cursive;
+  font-size: 21px;
+  font-weight: 700;
+}
+.app {
+    width: 320px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+}
+
+.search input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.search button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #4facfe;
+    color: #fff;
+    cursor: pointer;
+}
+
+.weather img {
+    width: 100px;
+    margin: 10px 0;
+}
+
+.weather h1 {
+    font-size: 48px;
+}
+
+.weather h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.weather p {
+    color: #555;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.details div span {
+    font-size: 12px;
+    color: #777;
+}
+
+.details div p {
+    font-size: 16px;
+    font-weight: bold;
+}

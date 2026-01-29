@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <div class="search">
+        <input type="text" placeholder="Enter city name" />
+        <button id="btn">Search</button>
+      </div>
+
+      <div class="weather">
+        <img id="icon" src="" alt="" />
+        <h1 id="temp">--°C</h1>
+        <h2 id="city">City</h2>
+        <p id="condition">---</p>
+
+        <div class="details">
+          <div>
+            <span>Humidity</span>
+            <p id="dh">--%</p>
+          </div>
+          <div>
+            <span>Wind</span>
+            <p id="wind">-- km/h</p>
+          </div>
+          <div>
+            <span>Feels Like</span>
+            <p id="feels">--°C</p>
+          </div>
+        </div>
+      </div>
+      <p class="right">© All Rights Reserved <span>Daniyal Ansari</span></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
